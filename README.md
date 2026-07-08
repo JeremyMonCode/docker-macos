@@ -1,6 +1,6 @@
 Markdown
 
-# Docker macOS (Sequoia)
+# Docker macOS 
 
 Ce dépôt contient la configuration nécessaire pour faire tourner un environnement macOS Sequoia dans un conteneur Docker sous Linux (Kubuntu).
 
